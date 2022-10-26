@@ -62,7 +62,7 @@ Fill in the mainbots token and leave it true ths will be your primary bot.
 then open terminal in the same folder then do npm run StartSyatem
 
 ***
-1.3 Command Creating
+# 1.3 Command Creating
 
 Creating a command is quite simple using 2 packages
 - fs.js
