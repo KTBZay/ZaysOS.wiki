@@ -22,6 +22,7 @@ Go to ./configuration.js and you will see this
 
 ```
 const C = {
+    enableMain: true,
     user: {
         Username: "John Doe",
         Password: "",
@@ -29,19 +30,24 @@ const C = {
     },
     bots: {
         token1: "",
-        mainbot: true,
+        mainbot: false,
         token2: "",
         secbot: false,
         token3: "",
         thirdbot: false
     }
 }
-module.exports = {
-    C
-}
+BuiltInServer(false,C.user.Username,C.user.Port)
 ```
 
-in this pick a user name and password.
+to pick a user name and password go here.
+```
+    user: {
+        Username: "John Doe",
+        Password: "",
+        Port: 200
+    },
+```
 
 and also do not change the port.
 
@@ -58,6 +64,16 @@ in this section
     }
 ```
 Fill in the mainbots token and leave it true ths will be your primary bot.
+
+to use the internal server set BuiltinServer to true
+```
+BuiltInServer(true,C.user.Username,C.user.Port)
+```
+and disable the main
+```
+enableMain: false,
+```
+
 
 then open terminal in the same folder then do npm run StartSyatem
 
